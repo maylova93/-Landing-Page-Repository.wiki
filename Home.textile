@@ -1,0 +1,28 @@
+## Landing Page
+Det er supermarkedets hovedindgang på internettet, hvor besøgende først ankommer.
+## Loading Screen
+ Det er et skilt, der fortæller besøgende "Vent venligst, vi forbereder alt!"
+## Ask for category/ Get ready category
+ Vi vælger hvilke afdelinger af supermarkedet, der skal vises, f.eks. tøj til kvinder, tøj til mænd, selvpleje, elektronik og biler.
+## Ask for 3 feature product / Get ready products
+Vi udvælger tre spændende varer, som vi ønsker at præsentere først.
+## Send category / Send products
+Vi placerer varerne i de relevante afdelinger på hjemmesiden.
+## Received Data
+Det svarer til at få leveret varerne til supermarkedet.
+## Check data exist or not
+ Vi kontrollerer om alle varerne er klar til kunderne. Hvis noget mangler, kan vi ikke sælge det.
+## Show Error
+Hvis der mangler noget, informerer vi kunderne om "Der er et problem, prøv igen senere".
+## If data Exist
+Hvis alt er klar, er vi klar til at sælge.
+## Loading Screen
+ Mens vi tjekker varerne, viser vi stadig "Vent venligst" skiltet.
+## Create Products View
+Vi præsenterer de tre udvalgte varer, så besøgende kan se dem med det samme.
+## Create Category View
+ Vi forbereder også de forskellige afdelinger som f.eks. tøj til kvinder, tøj til mænd, selvpleje, elektronik og biler, så besøgende kan udforske og shoppe.* 
+
+
+
+
